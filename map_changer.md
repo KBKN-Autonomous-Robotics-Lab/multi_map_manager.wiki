@@ -1,0 +1,1 @@
+map_changerは、[[map_merger]] で出力したディレクトリを指定することで、[orange_navigation](https://github.com/KBKN-Autonomous-Robotics-Lab/orange_navigation) によるナビゲーション中の地図の切り替えを実現するためのROSパッケージです。
